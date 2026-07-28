@@ -205,6 +205,58 @@ Player(const Player& other)
 
 그래서 C++에서는 객체가 자원을 소유할 때 복사 규칙을 신중하게 정해야 합니다.
 
+게임에서는 모든 데이터를 깊은 복사하는 것이 항상 좋은 것은 아닙니다.
+
+보통 다음처럼 나누어 생각합니다.
+
+```text
+공유해도 되는 읽기 전용 데이터
+-> 주소나 참조로 공유
+
+객체마다 달라져야 하는 상태
+-> 각 객체가 별도로 보관
+
+원본과 완전히 독립된 복사본이 필요함
+-> 깊은 복사
+```
+
+예를 들어 몬스터 데이터는 이렇게 나눌 수 있습니다.
+
+```cpp
+class MonsterData
+{
+public:
+    string name;
+    int maxHp;
+    int attack;
+};
+
+class MonsterInstance
+{
+public:
+    const MonsterData* data; // 공유
+    int currentHp;           // 개별 상태
+};
+```
+
+`MonsterData`는 여러 몬스터가 공유해도 되는 원형 데이터입니다.
+
+반면 `currentHp`는 실제 몬스터마다 달라져야 하므로 각 인스턴스가 따로 가집니다.
+
+```text
+Slime_01.data -> SlimeData
+Slime_02.data -> SlimeData
+Slime_03.data -> SlimeData
+
+Slime_01.currentHp = 40
+Slime_02.currentHp = 100
+Slime_03.currentHp = 70
+```
+
+즉 기본 데이터나 리소스처럼 여러 객체가 같이 써도 되는 것은 깊은 복사하지 않고 공유하는 것이 효율적입니다.
+
+반대로 현재 HP, 위치, 상태이상, 쿨타임처럼 객체마다 달라져야 하는 정보는 각 객체가 독립적으로 가져야 합니다.
+
 다음 개념들과 이어집니다.
 
 ```text
@@ -224,4 +276,4 @@ Rule of Five
 - `a`와 `b` 포인터 변수 자체의 주소도 같아지는 걸까?
 - 얕은 복사가 포인터 멤버를 가진 클래스에서 위험한 이유는 무엇일까?
 - 깊은 복사는 얕은 복사와 어떻게 다를까?
-
+- 게임 객체에서 공유해도 되는 데이터와 객체마다 독립적으로 가져야 하는 데이터는 어떻게 구분할까?

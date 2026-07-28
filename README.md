@@ -36,6 +36,10 @@
 | 17 | [클래스와 객체](notes/cpp/17_class_object.md) | 완료 |
 | 18 | [this 포인터](notes/cpp/18_this_pointer.md) | 완료 |
 | 19 | [얕은 복사와 깊은 복사](notes/cpp/19_shallow_deep_copy.md) | 완료 |
+| 20 | [복사 생성자](notes/cpp/20_copy_constructor.md) | 완료 |
+| 21 | [대입 연산자](notes/cpp/21_assignment_operator.md) | 완료 |
+| 22 | [Rule of Three](notes/cpp/22_rule_of_three.md) | 완료 |
+| 23 | [Rule of Five](notes/cpp/23_rule_of_five.md) | 완료 |
 
 ### 면접 답변
 
