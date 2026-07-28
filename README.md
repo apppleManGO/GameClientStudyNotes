@@ -35,6 +35,7 @@
 | 16 | [접근 지정자](notes/cpp/16_access_specifiers.md) | 완료 |
 | 17 | [클래스와 객체](notes/cpp/17_class_object.md) | 완료 |
 | 18 | [this 포인터](notes/cpp/18_this_pointer.md) | 완료 |
+| 19 | [얕은 복사와 깊은 복사](notes/cpp/19_shallow_deep_copy.md) | 완료 |
 
 ### 면접 답변
 
