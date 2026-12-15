@@ -40,7 +40,7 @@
 | 21 | [대입 연산자](notes/cpp/21_assignment_operator.md) | 완료 |
 | 22 | [Rule of Three](notes/cpp/22_rule_of_three.md) | 완료 |
 | 23 | [Rule of Five](notes/cpp/23_rule_of_five.md) | 완료 |
-| 24 | [Lvalue와 Rvalue](notes/cpp/24_lvalue_rvalue.md) | 학습 중 |
+| 24 | [Lvalue와 Rvalue](notes/cpp/24_lvalue_rvalue.md) | 완료 |
 
 ### 면접 답변
 
