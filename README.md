@@ -43,6 +43,12 @@
 | 24 | [Lvalue와 Rvalue](notes/cpp/24_lvalue_rvalue.md) | 완료 |
 | 25 | [이동 의미론과 std::move](notes/cpp/25_move_semantics.md) | 완료 |
 
+### 게임 기획
+
+| 번호 | 주제 | 상태 |
+| --- | --- | --- |
+| 01 | [코어 루프 (Core Loop)](notes/game_design/01_core_loop.md) | 완료 |
+
 ### 면접 답변
 
 | 주제 | 파일 |
@@ -70,6 +76,7 @@ notes/
   cpp/        C++ 기초, 메모리, 포인터, 객체지향
   unity/      Unity 개념
   unreal/     Unreal 개념
+  game_design/ 게임 기획 이론
   interview/  면접 답변 정리
 ```
 
