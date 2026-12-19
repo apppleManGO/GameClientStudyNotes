@@ -50,6 +50,12 @@
 | 01 | [코어 루프 (Core Loop)](notes/game_design/01_core_loop.md) | 완료 |
 | 02 | [MDA 프레임워크](notes/game_design/02_mda_framework.md) | 완료 |
 
+### 게임 엔진
+
+| 번호 | 주제 | 상태 |
+| --- | --- | --- |
+| 01 | 게임 루프 (Game Loop) | 완료 (2026-12-18) |
+
 ### 면접 답변
 
 | 주제 | 파일 |
