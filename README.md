@@ -42,6 +42,7 @@
 | 23 | [Rule of Five](notes/cpp/23_rule_of_five.md) | 완료 |
 | 24 | [Lvalue와 Rvalue](notes/cpp/24_lvalue_rvalue.md) | 완료 |
 | 25 | [이동 의미론과 std::move](notes/cpp/25_move_semantics.md) | 완료 |
+| 26 | 복사 생략과 RVO·NRVO | 완료 (2026-12-21) |
 
 ### 게임 기획
 
